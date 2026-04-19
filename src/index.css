@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* 设计基线：深色背景 + 白字（与 AGENTS.md 一致） */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-dvh bg-[#0a0a0a] text-[#ffffff] antialiased;
+    font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  }
+}
